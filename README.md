@@ -60,3 +60,17 @@ Le LLM reçoit les résultats et :
 
 ---
 
+### Steps
+
+1. prepare sql database
+ install sql lite:
+ sudo apt install sqlite3
+
+ create sql database:
+sqlite3 data/sqldb.db
+
+ajout des donnees dans la base:
+.read data/sql/chinook_sqlite.sql
+
+
+
